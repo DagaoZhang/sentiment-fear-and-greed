@@ -1,2 +1,4 @@
 backtrader==1.9.74.123
 matplotlib==v3.2.2
+# moomoo OpenAPI SDK (see docs/MOOMOO_SETUP.md)
+moomoo-api
